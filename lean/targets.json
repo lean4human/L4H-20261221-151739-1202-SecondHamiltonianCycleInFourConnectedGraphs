@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-151739-1202-SecondHamiltonianCycleInFourConnectedGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dba2c22bae527bf23befc5cb7dcded86c10aaba4269d99f82e6f7a215ba85a13",
+      "source": {
+        "revision": "6dedd648b75b252db5d1a19880359bdf8b95d4c7",
+        "path": "README.md",
+        "sha256": "09cc493ecc131a3222d92c109ddf43de6b83d1ce4c5f5e2f80bb5debea4f3be1",
+        "authors": [
+          "Herbert Fleischner"
+        ],
+        "locator": "Open Problem Garden 47294, sole sentence under Conjecture",
+        "prior_credit": "Open Problem Garden credits the conjecture to Herbert Fleischner. His paper on uniquely Hamiltonian graphs treats minimum degree four. Open Math Agents records a solution by @mkalme for graphs with at least two vertices each adjacent to every other vertex."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a finite simple undirected graph on at least five vertices. Suppose that deleting any set of at most three vertices leaves a connected graph. For every Hamiltonian cycle $C$ in $G$, there is a Hamiltonian cycle $D$ in $G$ with $E(D)\\ne E(C)$.",
+          "title": "A second Hamiltonian cycle in a four-connected graph",
+          "value": "The question tests whether connectivity after every deletion of up to three vertices rules out a unique Hamiltonian cycle. A minimum degree of four alone allows uniqueness."
+        },
+        "zh": {
+          "statement": "设 $G$ 是至少有五个顶点的有限简单无向图，删去任意至多三个顶点后仍连通。对 $G$ 的每个哈密顿圈 $C$，都存在另一个哈密顿圈 $D$，使得 $E(D)\\ne E(C)$。",
+          "title": "四连通图中的第二个哈密顿圈",
+          "value": "最小度为四的图仍可能只有一个哈密顿圈。这个猜想问，若删去至多三个顶点后图始终连通，能否排除这种唯一性。"
+        }
+      }
+    }
+  }
 }
