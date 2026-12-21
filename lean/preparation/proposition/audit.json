@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "On five vertices, deleting three leaves two vertices, so each pair must be adjacent. The two vertex orders zero one two three four and zero two one three four have different undirected edge sets.",
+      "clause": "graph",
+      "conclusion": "The returned cycle spans the same graph and has a different edge set. Rotation and reversal alone cannot satisfy the inequality.",
+      "definitions": "Four-vertex connectivity requires at least five vertices and a connected induced remainder after each deletion of at most three vertices.",
+      "dependencies": "The earlier cited construction guarantees minimum degree four. That degree bound alone does not give the vertex-deletion condition. The pinned formal proof handles only graphs with two distinct universal vertices.",
+      "hypotheses": "The graph is finite, simple and undirected. The hypothesis on the closed walk requires it to be a Hamiltonian cycle.",
+      "nonvacuity": "The complete graph on five vertices satisfies every allowed deletion test and admits the two indicated spanning cycles.",
+      "quantifiers": "The statement quantifies over every finite vertex type, graph and Hamiltonian cycle under the stated connectivity condition.",
+      "scope_and_credit": "The original Garden post credits Herbert Fleischner. The prior case proof uses two universal vertices to exchange labels and obtain a distinct cycle. The complementary case remains outside that theorem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On five vertices, deleting three leaves two vertices, so each pair must be adjacent. The two vertex orders zero one two three four and zero two one three four have different undirected edge sets.",
+      "clause": "order",
+      "conclusion": "The returned cycle spans the same graph and has a different edge set. Rotation and reversal alone cannot satisfy the inequality.",
+      "definitions": "Four-vertex connectivity requires at least five vertices and a connected induced remainder after each deletion of at most three vertices.",
+      "dependencies": "The earlier cited construction guarantees minimum degree four. That degree bound alone does not give the vertex-deletion condition. The pinned formal proof handles only graphs with two distinct universal vertices.",
+      "hypotheses": "The graph is finite, simple and undirected. The hypothesis on the closed walk requires it to be a Hamiltonian cycle.",
+      "nonvacuity": "The complete graph on five vertices satisfies every allowed deletion test and admits the two indicated spanning cycles.",
+      "quantifiers": "The statement quantifies over every finite vertex type, graph and Hamiltonian cycle under the stated connectivity condition.",
+      "scope_and_credit": "The original Garden post credits Herbert Fleischner. The prior case proof uses two universal vertices to exchange labels and obtain a distinct cycle. The complementary case remains outside that theorem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On five vertices, deleting three leaves two vertices, so each pair must be adjacent. The two vertex orders zero one two three four and zero two one three four have different undirected edge sets.",
+      "clause": "deletion",
+      "conclusion": "The returned cycle spans the same graph and has a different edge set. Rotation and reversal alone cannot satisfy the inequality.",
+      "definitions": "Four-vertex connectivity requires at least five vertices and a connected induced remainder after each deletion of at most three vertices.",
+      "dependencies": "The earlier cited construction guarantees minimum degree four. That degree bound alone does not give the vertex-deletion condition. The pinned formal proof handles only graphs with two distinct universal vertices.",
+      "hypotheses": "The graph is finite, simple and undirected. The hypothesis on the closed walk requires it to be a Hamiltonian cycle.",
+      "nonvacuity": "The complete graph on five vertices satisfies every allowed deletion test and admits the two indicated spanning cycles.",
+      "quantifiers": "The statement quantifies over every finite vertex type, graph and Hamiltonian cycle under the stated connectivity condition.",
+      "scope_and_credit": "The original Garden post credits Herbert Fleischner. The prior case proof uses two universal vertices to exchange labels and obtain a distinct cycle. The complementary case remains outside that theorem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On five vertices, deleting three leaves two vertices, so each pair must be adjacent. The two vertex orders zero one two three four and zero two one three four have different undirected edge sets.",
+      "clause": "first",
+      "conclusion": "The returned cycle spans the same graph and has a different edge set. Rotation and reversal alone cannot satisfy the inequality.",
+      "definitions": "Four-vertex connectivity requires at least five vertices and a connected induced remainder after each deletion of at most three vertices.",
+      "dependencies": "The earlier cited construction guarantees minimum degree four. That degree bound alone does not give the vertex-deletion condition. The pinned formal proof handles only graphs with two distinct universal vertices.",
+      "hypotheses": "The graph is finite, simple and undirected. The hypothesis on the closed walk requires it to be a Hamiltonian cycle.",
+      "nonvacuity": "The complete graph on five vertices satisfies every allowed deletion test and admits the two indicated spanning cycles.",
+      "quantifiers": "The statement quantifies over every finite vertex type, graph and Hamiltonian cycle under the stated connectivity condition.",
+      "scope_and_credit": "The original Garden post credits Herbert Fleischner. The prior case proof uses two universal vertices to exchange labels and obtain a distinct cycle. The complementary case remains outside that theorem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On five vertices, deleting three leaves two vertices, so each pair must be adjacent. The two vertex orders zero one two three four and zero two one three four have different undirected edge sets.",
+      "clause": "second",
+      "conclusion": "The returned cycle spans the same graph and has a different edge set. Rotation and reversal alone cannot satisfy the inequality.",
+      "definitions": "Four-vertex connectivity requires at least five vertices and a connected induced remainder after each deletion of at most three vertices.",
+      "dependencies": "The earlier cited construction guarantees minimum degree four. That degree bound alone does not give the vertex-deletion condition. The pinned formal proof handles only graphs with two distinct universal vertices.",
+      "hypotheses": "The graph is finite, simple and undirected. The hypothesis on the closed walk requires it to be a Hamiltonian cycle.",
+      "nonvacuity": "The complete graph on five vertices satisfies every allowed deletion test and admits the two indicated spanning cycles.",
+      "quantifiers": "The statement quantifies over every finite vertex type, graph and Hamiltonian cycle under the stated connectivity condition.",
+      "scope_and_credit": "The original Garden post credits Herbert Fleischner. The prior case proof uses two universal vertices to exchange labels and obtain a distinct cycle. The complementary case remains outside that theorem.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On five vertices, deleting three leaves two vertices, so each pair must be adjacent. The two vertex orders zero one two three four and zero two one three four have different undirected edge sets.",
+      "clause": "different",
+      "conclusion": "The returned cycle spans the same graph and has a different edge set. Rotation and reversal alone cannot satisfy the inequality.",
+      "definitions": "Four-vertex connectivity requires at least five vertices and a connected induced remainder after each deletion of at most three vertices.",
+      "dependencies": "The earlier cited construction guarantees minimum degree four. That degree bound alone does not give the vertex-deletion condition. The pinned formal proof handles only graphs with two distinct universal vertices.",
+      "hypotheses": "The graph is finite, simple and undirected. The hypothesis on the closed walk requires it to be a Hamiltonian cycle.",
+      "nonvacuity": "The complete graph on five vertices satisfies every allowed deletion test and admits the two indicated spanning cycles.",
+      "quantifiers": "The statement quantifies over every finite vertex type, graph and Hamiltonian cycle under the stated connectivity condition.",
+      "scope_and_credit": "The original Garden post credits Herbert Fleischner. The prior case proof uses two universal vertices to exchange labels and obtain a distinct cycle. The complementary case remains outside that theorem.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a5cc5e98eeb2e6afd3563dd11921286ea642aa52eccee5bf39bfcecf66dfb00b",
+  "repository": "lean4human/L4H-20261221-151739-1202-SecondHamiltonianCycleInFourConnectedGraphs",
+  "reviewer_operation": "site-review-tjNa3Mrq2PNQKSSqkw1BAg1-3DHDDpLauP_8zykyDkA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen proposition states the vertex-deletion characterization of four-connectivity and matches the single conjecture in the verified original. The cycle is represented by a closed spanning walk, while the distinct undirected edge set ensures that the two traversals describe different cycles. The located related result is restricted to two universal vertices.",
+  "source_digest": "09cc493ecc131a3222d92c109ddf43de6b83d1ce4c5f5e2f80bb5debea4f3be1",
+  "target_id": "proposition"
+}

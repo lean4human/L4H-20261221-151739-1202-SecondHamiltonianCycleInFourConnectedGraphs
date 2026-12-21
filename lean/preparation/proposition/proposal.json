@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Every $ 4 $-connected graph",
+      "id": "graph",
+      "lean_fragment": "∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ 4 $-connected",
+      "id": "order",
+      "lean_fragment": "4 < Fintype.card V",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ 4 $-connected",
+      "id": "deletion",
+      "lean_fragment": "∀ S : Finset V, S.card ≤ 3 → (G.induce ((S : Set V)ᶜ)).Connected",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with a Hamilton cycle",
+      "id": "first",
+      "lean_fragment": "∀ (v : V) (C : G.Walk v v), C.IsHamiltonianCycle",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "has a second Hamilton cycle",
+      "id": "second",
+      "lean_fragment": "∃ (w : V) (D : G.Walk w w), D.IsHamiltonianCycle",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a second Hamilton cycle",
+      "id": "different",
+      "lean_fragment": "D.edgeSet ≠ C.edgeSet",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6dedd648b75b252db5d1a19880359bdf8b95d4c7",
+  "reading": {
+    "en": {
+      "contribution": "The question tests whether connectivity after every deletion of up to three vertices rules out a unique Hamiltonian cycle. A minimum degree of four alone allows uniqueness.",
+      "credit": "Open Problem Garden credits the conjecture to Herbert Fleischner. His paper on uniquely Hamiltonian graphs treats minimum degree four. Open Math Agents records a solution by @mkalme for graphs with at least two vertices each adjacent to every other vertex.",
+      "motivation": "Can a graph remain connected after any three vertices are deleted and still have exactly one Hamiltonian cycle?",
+      "statement": "Let $G$ be a finite simple undirected graph on at least five vertices. Suppose that deleting any set of at most three vertices leaves a connected graph. For every Hamiltonian cycle $C$ in $G$, there is a Hamiltonian cycle $D$ in $G$ with $E(D)\\ne E(C)$.",
+      "title": "A second Hamiltonian cycle in a four-connected graph"
+    },
+    "zh": {
+      "contribution": "最小度为四的图仍可能只有一个哈密顿圈。这个猜想问，若删去至多三个顶点后图始终连通，能否排除这种唯一性。",
+      "credit": "Open Problem Garden 将猜想归于 Herbert Fleischner。他的论文研究最小度为四且只有一个哈密顿圈的图。Open Math Agents 收录了 @mkalme 的一个特例解答，适用于至少有两个顶点各自与其余所有顶点相邻的情形。",
+      "motivation": "一张图在任意删去三个顶点后仍然连通，它还能恰好只有一个哈密顿圈吗？",
+      "statement": "设 $G$ 是至少有五个顶点的有限简单无向图，删去任意至多三个顶点后仍连通。对 $G$ 的每个哈密顿圈 $C$，都存在另一个哈密顿圈 $D$，使得 $E(D)\\ne E(C)$。",
+      "title": "四连通图中的第二个哈密顿圈"
+    }
+  },
+  "repository": "lean4human/L4H-20261221-151739-1202-SecondHamiltonianCycleInFourConnectedGraphs",
+  "review_scope": {
+    "boundary_cases": "The empty deletion set checks connectivity of the original graph. Sets of one, two and three vertices are also included. The first possible order is five. A graph without a Hamiltonian cycle imposes no existence requirement.",
+    "correspondence": {
+      "conclusion": "Given any Hamiltonian cycle in the graph, there is one with a different set of undirected edges.",
+      "correspondence": "The two walks are in the same graph. Changing the starting vertex or reversing a traversal preserves its edge set. The inequality of edge sets excludes both ways of counting the first cycle again.",
+      "definitions": "Four-connectivity requires more than four vertices and connectivity on the complement of every set of fewer than four vertices. A Hamiltonian closed walk visits every vertex once apart from the repeated endpoint.",
+      "hypotheses": "Connectivity refers to vertex deletion. A Hamiltonian cycle visits each vertex exactly once before returning to its starting vertex. Two traversals with the same undirected edge set count as one cycle.",
+      "reviewer": "site-review-tjNa3Mrq2PNQKSSqkw1BAg1-3DHDDpLauP_8zykyDkA",
+      "scope": "The complete Garden post contains one conjecture. The separately linked problem concerns regular graphs. No regularity or universal-vertex hypothesis is imposed here.",
+      "source_statement": "Let $G$ be a finite simple undirected graph on at least five vertices. Suppose that deleting any set of at most three vertices leaves a connected graph. For every Hamiltonian cycle $C$ in $G$, there is a Hamiltonian cycle $D$ in $G$ with $E(D)\\ne E(C)$."
+    },
+    "dependencies": "Mathlib finite vertex sets, induced graphs, connectivity, Hamiltonian closed walks and sets of unordered edges. Decidable equality on a finite vertex type is used to count visits.",
+    "domains": "Finite simple undirected graphs on at least five vertices. The deletion sets are vertex sets.",
+    "nonvacuity": "A complete graph on five vertices satisfies the deletion condition, and any cyclic order of its five vertices gives a Hamiltonian cycle.",
+    "preparer": "site-publication-6dedd648b75b252db5d1a19880359bdf8b95d4c7",
+    "reviewer": "site-review-tjNa3Mrq2PNQKSSqkw1BAg1-3DHDDpLauP_8zykyDkA",
+    "source_sha256": "09cc493ecc131a3222d92c109ddf43de6b83d1ce4c5f5e2f80bb5debea4f3be1",
+    "target_digest": "dba2c22bae527bf23befc5cb7dcded86c10aaba4269d99f82e6f7a215ba85a13"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Herbert Fleischner"
+    ],
+    "locator": "Open Problem Garden 47294, sole sentence under Conjecture",
+    "path": "README.md",
+    "prior_credit": "Open Problem Garden credits the conjecture to Herbert Fleischner. His paper on uniquely Hamiltonian graphs treats minimum degree four. Open Math Agents records a solution by @mkalme for graphs with at least two vertices each adjacent to every other vertex.",
+    "revision": "6dedd648b75b252db5d1a19880359bdf8b95d4c7",
+    "sha256": "09cc493ecc131a3222d92c109ddf43de6b83d1ce4c5f5e2f80bb5debea4f3be1"
+  },
+  "source_digest": "09cc493ecc131a3222d92c109ddf43de6b83d1ce4c5f5e2f80bb5debea4f3be1",
+  "sources": {
+    "README.md": {
+      "sha256": "09cc493ecc131a3222d92c109ddf43de6b83d1ce4c5f5e2f80bb5debea4f3be1"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Hamiltonian\n\ndef wishpool_target_prop : Prop :=\n  ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V),\n    4 < Fintype.card V →\n    (∀ S : Finset V, S.card ≤ 3 → (G.induce ((S : Set V)ᶜ)).Connected) →\n    ∀ (v : V) (C : G.Walk v v), C.IsHamiltonianCycle →\n      ∃ (w : V) (D : G.Walk w w), D.IsHamiltonianCycle ∧ D.edgeSet ≠ C.edgeSet\n",
+    "state": "preparing",
+    "target_digest": "dba2c22bae527bf23befc5cb7dcded86c10aaba4269d99f82e6f7a215ba85a13"
+  },
+  "target_id": "proposition"
+}
